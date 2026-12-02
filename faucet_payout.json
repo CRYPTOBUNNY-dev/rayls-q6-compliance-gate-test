@@ -1,0 +1,17 @@
+{
+ "step": 0,
+ "step_name": "faucet payout to issuer (5 USDr)",
+ "hash": "0x6df722703fc288e5e16a4bc8ea2fc68adf0f8ef6ef3b9909d20b3f455c5df5db",
+ "block": 26588543,
+ "time_ist": "2026-12-02 18:48:09 IST",
+ "status": "success",
+ "expect": "pass",
+ "sender_role": "faucet backend",
+ "sender": "0x89a6c920d68CF9f0D1344ea68dbD4d44c210CD8F",
+ "to": "0xf10A827AC3e930873AcE860bdBa2f310d802Da24",
+ "recipient": "0xC593D71205E3e45C1A04E38af6b39852a7d69B43",
+ "amount_usdr": "5",
+ "method": "requestEthFor(address)",
+ "explorer": "https://testnet-explorer.rayls.com/tx/0x6df722703fc288e5e16a4bc8ea2fc68adf0f8ef6ef3b9909d20b3f455c5df5db",
+ "precheck": "n/a (backend call after HTTP 201 from POST /api/faucet/request at 18:48:08 IST)"
+}

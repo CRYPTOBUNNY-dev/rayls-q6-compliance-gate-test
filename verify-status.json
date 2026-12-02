@@ -1,0 +1,13 @@
+{
+ "checked_at_ist": "2026-12-02 18:59:39 IST",
+ "explorer_total_blocks": 26582906,
+ "rpc_block": 26589791,
+ "explorer_lag_blocks": 6885,
+ "verify_http_status": 404,
+ "verify_body": {
+  "message": "Address is not a smart-contract"
+ },
+ "status": "not verified: explorer indexer stalled at block 26,582,906 (seen unchanged at 18:52:57, 18:55 and 18:59:39 IST); deploy is at 26,588,847",
+ "compiler": "v0.8.24+commit.e11b9ed9",
+ "retry": "rerun verify.py after explorer total_blocks passes 26588847"
+}

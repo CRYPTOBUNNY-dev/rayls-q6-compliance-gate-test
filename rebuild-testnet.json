@@ -1,0 +1,162 @@
+{
+ "contract": "0x31f3681cdB5Addb52e30598506B6458F67355A93",
+ "chain_id": 7295799,
+ "from_block": 26588840,
+ "to_block": 26588898,
+ "events": 9,
+ "failed_calls": [
+  {
+   "block": 26588868,
+   "tx": "0x3ecac1888ca56d6b45945788fb3caf0392080c02421210d76add3e0b5a7d539e",
+   "from": "0x15F88A92331668A7ca5918d218240b1cfec4AA63",
+   "call": "transfer(0x461b9C2510f8cf05838bF6eC17691d61A1A49842, 50000000000000000000)",
+   "gas_used": 36166,
+   "time_ist": "2026-12-02 18:51:09 IST"
+  },
+  {
+   "block": 26588876,
+   "tx": "0x1447d94e23528acc46d17bc0531123f937bbf7a2427ab219937b553ebbbc12c2",
+   "from": "0x15F88A92331668A7ca5918d218240b1cfec4AA63",
+   "call": "transfer(0xBD5f0929AA2fe7F583850009D6090514C32154Fe, 10000000000000000000)",
+   "gas_used": 31541,
+   "time_ist": "2026-12-02 18:51:13 IST"
+  },
+  {
+   "block": 26588880,
+   "tx": "0x79b5cb51a993f23fb2cee002bf3c802a1dcd3894e4dffae8daa3ae9339c86ec6",
+   "from": "0x15F88A92331668A7ca5918d218240b1cfec4AA63",
+   "call": "redeem(10000000000000000000)",
+   "gas_used": 23808,
+   "time_ist": "2026-12-02 18:51:15 IST"
+  },
+  {
+   "block": 26588893,
+   "tx": "0x877939424a9976a548168c033f32ba4910cdb980d894c8671ef73981403d13f0",
+   "from": "0xBD5f0929AA2fe7F583850009D6090514C32154Fe",
+   "call": "transfer(0x15F88A92331668A7ca5918d218240b1cfec4AA63, 10000000000000000000)",
+   "gas_used": 36169,
+   "time_ist": "2026-12-02 18:51:23 IST"
+  }
+ ],
+ "holders": {
+  "0x15F88A92331668A7ca5918d218240b1cfec4AA63": {
+   "rebuilt": "900000000000000000000",
+   "onchain_balanceOf": "900000000000000000000",
+   "attestation": {
+    "subject": "0xb6cdff5cbecfd53002007c2f9fe5ddf46b42974308bd49398645c486a40a6fbb",
+    "level": 2,
+    "jurisdiction": "BR",
+    "expiresAt": 0,
+    "revoked": false
+   },
+   "frozen": false
+  },
+  "0xBD5f0929AA2fe7F583850009D6090514C32154Fe": {
+   "rebuilt": "60000000000000000000",
+   "onchain_balanceOf": "60000000000000000000",
+   "attestation": {
+    "subject": "0xae62318caf26056e503facc2f2361fe8ffab7c21ad9fafeb2679070971d1d1d2",
+    "level": 1,
+    "jurisdiction": "BR",
+    "expiresAt": 0,
+    "revoked": true
+   },
+   "frozen": false
+  }
+ },
+ "totalSupply_rebuilt": "960000000000000000000",
+ "totalSupply_onchain": "960000000000000000000",
+ "rebuild_matches_chain": true,
+ "timeline": [
+  {
+   "block": 26588851,
+   "tx": "0x4cb2169c1301b704182f744df3307cde2786cba7cfbd26eb0076427c0340a6da",
+   "event": "Attested",
+   "args": {
+    "wallet": "0x15F88A92331668A7ca5918d218240b1cfec4AA63",
+    "subject": "0xb6cdff5cbecfd53002007c2f9fe5ddf46b42974308bd49398645c486a40a6fbb",
+    "level": 2,
+    "jurisdiction": "BR",
+    "expiresAt": 0
+   }
+  },
+  {
+   "block": 26588856,
+   "tx": "0x27cac99503ab09eeb68348589bbba3142e352953ec1b5b9d5c4f4dadf99b452b",
+   "event": "Attested",
+   "args": {
+    "wallet": "0xBD5f0929AA2fe7F583850009D6090514C32154Fe",
+    "subject": "0xae62318caf26056e503facc2f2361fe8ffab7c21ad9fafeb2679070971d1d1d2",
+    "level": 1,
+    "jurisdiction": "BR",
+    "expiresAt": 0
+   }
+  },
+  {
+   "block": 26588861,
+   "tx": "0xe340b4c62a900c340aaa5b90bd9ee0c87304d999e12193673ee3f3f4a3685469",
+   "event": "Transfer",
+   "args": {
+    "from": "0x0000000000000000000000000000000000000000",
+    "to": "0x15F88A92331668A7ca5918d218240b1cfec4AA63",
+    "value": 1000000000000000000000
+   }
+  },
+  {
+   "block": 26588865,
+   "tx": "0x01b4d9758930d05f2924bd983ec5e7f59f8b96da5b9108d9a3b0a8ebc4577d26",
+   "event": "Transfer",
+   "args": {
+    "from": "0x15F88A92331668A7ca5918d218240b1cfec4AA63",
+    "to": "0xBD5f0929AA2fe7F583850009D6090514C32154Fe",
+    "value": 100000000000000000000
+   }
+  },
+  {
+   "block": 26588872,
+   "tx": "0xfc53944dd08a4eb6c69f88df2882a19feae991cc46f82e4aaec0e3437a5a5347",
+   "event": "FreezeSet",
+   "args": {
+    "wallet": "0x15F88A92331668A7ca5918d218240b1cfec4AA63",
+    "frozen": true
+   }
+  },
+  {
+   "block": 26588885,
+   "tx": "0x49cebf12a0f610c20b2c1c7c95ec1e7f6ee76d2dc846702b3fa67b4034821433",
+   "event": "FreezeSet",
+   "args": {
+    "wallet": "0x15F88A92331668A7ca5918d218240b1cfec4AA63",
+    "frozen": false
+   }
+  },
+  {
+   "block": 26588889,
+   "tx": "0x1bf0250817bbc496ed6713aec64e9366a5e327f191012e9c8b7b62ac37492b6c",
+   "event": "Revoked",
+   "args": {
+    "wallet": "0xBD5f0929AA2fe7F583850009D6090514C32154Fe",
+    "subject": "0xae62318caf26056e503facc2f2361fe8ffab7c21ad9fafeb2679070971d1d1d2"
+   }
+  },
+  {
+   "block": 26588898,
+   "tx": "0x01eb3ada2ec9c310ca70cab4d51dec4fe2c8684cd39f726f885419edf0a623f3",
+   "event": "Transfer",
+   "args": {
+    "from": "0xBD5f0929AA2fe7F583850009D6090514C32154Fe",
+    "to": "0x0000000000000000000000000000000000000000",
+    "value": 40000000000000000000
+   }
+  },
+  {
+   "block": 26588898,
+   "tx": "0x01eb3ada2ec9c310ca70cab4d51dec4fe2c8684cd39f726f885419edf0a623f3",
+   "event": "Redeemed",
+   "args": {
+    "wallet": "0xBD5f0929AA2fe7F583850009D6090514C32154Fe",
+    "value": 40000000000000000000
+   }
+  }
+ ]
+}
