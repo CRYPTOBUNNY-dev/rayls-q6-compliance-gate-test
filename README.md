@@ -113,7 +113,7 @@ TokenOne, a Brazilian issuer, has tokenised debentures on the Rayls Public Chain
 
 I read one of its vaults, TKONE02 ([0x870c…7029](https://explorer.rayls.com/address/0x870c2c4cfAf895f55163385813164E5808AE7029)), and the compliance module behind it ([0x7Aa9…D026](https://explorer.rayls.com/address/0x7Aa92401dF4C0f52E744bB5C9d96CaF5aB07D026), a proxy). Here is what the chain shows:
 
-- A `setCompliance` call on the vault pointed it at this module on 20 Nov 2026, 17:53 IST. A single EOA sent it, not a multisig ([tx, block 14,862,478](https://explorer.rayls.com/tx/0xb4c872b3129f97ca86805f513140e618ba60366bc9de877b26d8c3cda77b522e)).
+- A `setCompliance` call on the vault pointed it at this module on 20 Nov 2026, 17:53 IST. It was sent from an externally owned account ([tx, block 14,862,478](https://explorer.rayls.com/tx/0xb4c872b3129f97ca86805f513140e618ba60366bc9de877b26d8c3cda77b522e)).
 - The module's source keeps personal data off chain. A wallet maps to an opaque subject id, and the subject holds an attestation with a level, a country code and an expiry. A code comment, in Portuguese, says redemption and burn are never blocked.
 - One subject (country code BR) was attested three times, each time with a new wallet bound to it. The first, on 10 Oct 2026, bound a proxy contract at level 2 ([tx](https://explorer.rayls.com/tx/0xceea075b95629f201ef4cee33eb1b9eeb61df828a7598d63544aad02e6593f1a)). On 20 Nov 2026 it bound a Safe multisig at level 1 ([tx](https://explorer.rayls.com/tx/0x13374c576c6510206ec25c3415fa7c63f7bba778474faaf1e8d8bb3676dd85d4)) and an EOA at level 3 ([tx](https://explorer.rayls.com/tx/0xba37e01322ccf968dc5c24b4334bf1d5dd88d6ead0a3ef4096ba32e15cc1b9a6)).
 
@@ -123,9 +123,9 @@ On 5 Dec 2026 I rechecked the public records. The `setCompliance` and three `att
 - A transfer between an attested wallet and an unattested one would be refused in both directions.
 - An unattested EOA that still held a small balance from before the module was added could redeem all of it, which matches the code comment.
 
-The module hides the person behind an id, but it publicly links several wallets, including a Safe, to the same subject and shows the country code. Chainlink's docs describe the same trade-off for its identity design. Gating protects eligibility but gives no confidentiality on its own.
+The module keeps the person's identity off chain behind an id. What stays public is which wallets share that id and its country code, the same trade-off Chainlink's docs describe for its identity design. Gating protects eligibility; reading privacy needs the second control.
 
-Rayls' vault terms add the off-chain part. Before a first deposit they require self-attested status and location, a geolocation check and KYC, plus wallet screening against blockchain analytics. Shares can be frozen if a wallet is later flagged ([Rayls Vaults terms, last modified 1 Oct 2026](https://dapp.rayls.com/vaults/terms)). For the launch deposits, Rayls says a KYC check with Sumsub was required and the pilot was capped at R$100,000 ([Rayls blog, 15 Oct 2026](https://www.rayls.com/blog/first-vault-on-rayls-launch-deposits-open?utm_source=medium&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny)). I have not tied that post to TKONE02 specifically. All of this is Rayls' published policy and figures, and I did not test any of it.
+Rayls' vault terms add the off-chain part. Before a first deposit they require self-attested status and location, a geolocation check and KYC, plus wallet screening against blockchain analytics. Shares can be frozen if a wallet is later flagged ([terms for vaults on Rayls, last modified 1 Oct 2026](https://dapp.rayls.com/vaults/terms)). For the launch deposits, Rayls says a KYC check with Sumsub was required and the pilot was capped at R$100,000 ([Rayls blog, 15 Oct 2026](https://www.rayls.com/blog/first-vault-on-rayls-launch-deposits-open?utm_source=medium&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny)). I have not tied that post to TKONE02 specifically. All of this is Rayls' published policy and figures, and I did not test any of it.
 
 ## What does connecting a private ledger to the public chain enable for an institution?
 
@@ -288,7 +288,7 @@ Rayls:
 - Rayls, What is Rayls (validator count, fetched 5 Dec 2026): https://www.rayls.com/what-is-rayls
 - TokenOne on Rayls, 11 Nov 2026: https://www.rayls.com/blog/tokenone-tokenised-brazilian-credit-rayls-public-chain?utm_source=medium&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny
 - First vault launch deposits, 15 Oct 2026: https://www.rayls.com/blog/first-vault-on-rayls-launch-deposits-open?utm_source=medium&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny
-- Rayls Vaults terms, last modified 1 Oct 2026: https://dapp.rayls.com/vaults/terms
+- Terms for vaults on Rayls, last modified 1 Oct 2026: https://dapp.rayls.com/vaults/terms
 - Rayls: https://www.rayls.com/?utm_source=medium&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny
 
 My test and reads:
