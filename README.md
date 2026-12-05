@@ -1,6 +1,6 @@
 # How can institutions use DeFi and stay compliant?
 
-> Rayls Rail week 5, question 6. Independent research by a Rayls ambassador, not official Rayls material. Last checked 5 Dec 2026.
+> Rayls Rail week 5, question 6. Independent research, not official Rayls material. Last checked 5 Dec 2026.
 
 Institutions can use DeFi and stay compliant when their own compliance checks are enforced through two separate controls: who may transact, and who may read the transactions. Rayls offers both controls: gated vaults such as TokenOne's TKONE02 on the Rayls Public Chain, Enygma Public (a testnet pilot) for payments shielded from the public but not from the auditor, and private networks. A token contract can enforce who may transact, as ERC-3643 tokens, BlackRock's BUIDL and Aave Horizon do. The ledger design decides who may read. A contract alone does not make anyone compliant, because rules such as MiCA and OFAC apply to the firms and people involved.
 
@@ -299,7 +299,7 @@ Contracts and my tests:
 - Demo contract on testnet: https://testnet-explorer.rayls.com/address/0x31f3681cdB5Addb52e30598506B6458F67355A93
 - Scripts, run logs and the keyless rebuild: this repository (see [TEST_RUN.md](TEST_RUN.md))
 
-Disclosure: I'm a Rayls ambassador. This is my own research, not financial or legal advice.
+Disclosure: This is my own research, not financial or legal advice.
 
 ## Repository contents
 
