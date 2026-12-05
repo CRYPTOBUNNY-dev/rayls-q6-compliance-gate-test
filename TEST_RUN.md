@@ -11,7 +11,7 @@ This README is generated from `runlog-testnet.json` and `rebuild-testnet.json`. 
 - Block range of the scripted test: 26588840 to 26588898
 - Wallets (throwaway EOAs, test-only): issuer `0xC593D71205E3e45C1A04E38af6b39852a7d69B43`, Alice `0x15F88A92331668A7ca5918d218240b1cfec4AA63`, Bob `0xBD5f0929AA2fe7F583850009D6090514C32154Fe`, Carol `0x461b9C2510f8cf05838bF6eC17691d61A1A49842`
 - Compiler: solc 0.8.24, optimizer on, 200 runs, evmVersion paris. The source in this folder compiles to the same runtime bytecode as the deployed contract, except for the issuer address stored as an immutable.
-- Source verification on the explorer: **verified (exact match)** on 5 Dec 2026, 10:54 IST. The explorer indexer had stalled on 2 Dec 2026 (indexed up to block 26,582,906 when I checked); it has since caught up and all 16 transaction pages load.
+- Source verification on the explorer: **verified (exact match)** on 5 Dec 2026, 10:54 IST. All 16 transaction pages load on the testnet explorer.
 
 ## Rules in the contract (DemoGateToken.sol)
 - Send or receive needs: attested, not revoked, not expired, not frozen (both sides).

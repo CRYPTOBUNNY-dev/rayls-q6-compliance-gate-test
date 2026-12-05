@@ -2,7 +2,7 @@
 
 > Rayls Rail week 5, question 6. Independent research by a Rayls ambassador, not official Rayls material. Last checked 5 Dec 2026.
 
-Institutions can use DeFi compliantly by setting two controls on purpose: who may transact, which a token contract enforces in products such as ERC-3643 tokens, BlackRock's BUIDL and Aave Horizon, and who may read, which the ledger design decides. Rayls offers both settings, with gated vaults such as TokenOne's TKONE02 on its public chain, Enygma Public (a testnet pilot) for payments shielded from the public but not from the auditor, and private networks. A contract alone does not make anyone compliant, because rules such as MiCA and OFAC apply to the firms and people involved, not to the code.
+Institutions can use DeFi and stay compliant by answering two separate questions on purpose: who may transact, which a token contract can enforce, as ERC-3643 tokens, BlackRock's BUIDL and Aave Horizon do, and who may read the transactions, which the ledger design decides. Rayls offers both settings, with gated vaults such as TokenOne's TKONE02 on its public chain, Enygma Public (a testnet pilot) for payments shielded from the public but not from the auditor, and private networks. A contract alone does not make anyone compliant, because rules such as MiCA and OFAC apply to the firms and people involved, not to the code.
 
 ![How can institutions use DeFi and stay compliant? Rayls Deep Answer, tested on the Rayls testnet on 2 and 5 Dec 2026](images/cover.png)
 
@@ -21,7 +21,7 @@ Facts checked between 2 and 5 Dec 2026. Each source below carries its own date.
 | Open entry, restricted reading | Anyone who registers (registration fee 0 in my reads of 2 and 5 Dec 2026) | Public: accounts, shield and unshield amounts, and that a shielded payment happened. Auditor: every shielded payment in full. | Rayls Enygma Public, a testnet pilot ([Rayls docs](https://docs.rayls.com/docs/enygma-public-who-sees-what), updated 11 Nov 2026). Public side tested by me on 5 Dec 2026; auditor view not observed. | Shielded from the public, not from the auditor. Docs say no contract can freeze or block funds. |
 | Gated network | Approved participants only | Rayls Private Networks: the operator's audit key and the participant ([Rayls docs](https://docs.rayls.com/docs/auditing), 11 Nov 2026). Avalanche Spruce: not stated in its [launch post](https://kr.avax.network/blog/financial-institutions-join-avalanche-evergreen-subnet-spruce-to-drive-on-chain-finance-innovation). | Rayls Private and Sovereign Networks (Rayls docs, 22 Oct and 11 Nov 2026; documented, not tested by me). Avalanche Spruce (testnet, valueless tokens, Apr 2023). | Most control. Shared liquidity only if the ledger is bridged to a public chain ([Rayls docs](https://docs.rayls.com/docs/connecting-rayls-sovereign-to-the-public-chain), 22 Oct 2026). |
 
-My main point: "permissioned" and "private" are two different settings, and most confusion about compliant DeFi comes from treating them as one.
+"Permissioned" and "private" are two different settings, and most confusion about compliant DeFi comes from treating them as one.
 
 ## Why are "who may transact" and "who may read" separate questions?
 
@@ -51,7 +51,7 @@ Bank money. J.P. Morgan says its JPMD deposit token on Base lets only its instit
 
 Shared identity. Chainlink's ACE, which its docs describe as in beta, stores credential types such as kyc, kyb and aml against a cross-chain identity. Chainlink's own docs say the identity-to-address mapping is public on chain by design ([CCID concepts, updated 17 Jul 2026](https://docs.chain.link/ace/concepts/cross-chain-identity)).
 
-The common thread: each of these sets who may transact. None of them, by itself, hides anything from the public.
+Each of these products sets who may transact. None of them, by itself, hides anything from the public.
 
 ## What did my test of a compliance gate on the Rayls testnet show?
 
@@ -97,7 +97,7 @@ What happened. Everything ran on 2 Dec 2026 between 18:50:53 and 18:51:25 IST, b
 
 *The explorer shows the demo contract source as verified (exact match), compiler 0.8.24, checked 5 Dec 2026.*
 
-Contract: [0x31f3681cdB5Addb52e30598506B6458F67355A93](https://testnet-explorer.rayls.com/address/0x31f3681cdB5Addb52e30598506B6458F67355A93). On 2 Dec 2026 the testnet explorer's indexer was behind the chain (it had indexed up to block 26,582,905, and this run starts at 26,588,840), so I first read every result from the public RPC. By 5 Dec 2026 it had caught up, and all 16 transaction pages load with the same blocks, times and statuses.
+Contract: [0x31f3681cdB5Addb52e30598506B6458F67355A93](https://testnet-explorer.rayls.com/address/0x31f3681cdB5Addb52e30598506B6458F67355A93). I read every result from the public RPC on 2 Dec 2026, and on 5 Dec 2026 all 16 transaction pages on the testnet explorer showed the same blocks, times and statuses.
 
 I ordered the steps so each failure has exactly one cause. In a first dry run I froze Alice after Bob was already revoked, so her failed transfer had two reasons. I moved the freeze earlier.
 
@@ -111,7 +111,7 @@ What this test does not prove. It says nothing about the quality of real KYC or 
 
 TokenOne, a Brazilian issuer, has tokenised debentures on the Rayls Public Chain. Rayls says the first three are worth R$35M ([Rayls blog, 11 Nov 2026](https://www.rayls.com/blog/tokenone-tokenised-brazilian-credit-rayls-public-chain?utm_source=medium&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny); Rayls' figure, which I did not test).
 
-I read one of its vaults, TKONE02 ([0x870c…7029](https://explorer.rayls.com/address/0x870c2c4cfAf895f55163385813164E5808AE7029)), and the compliance module behind it ([0x7Aa9…D026](https://explorer.rayls.com/address/0x7Aa92401dF4C0f52E744bB5C9d96CaF5aB07D026), a proxy). Here is what the chain shows:
+I read one of its vaults, TKONE02 ([0x870c…7029](https://explorer.rayls.com/address/0x870c2c4cfAf895f55163385813164E5808AE7029)), and the compliance module behind it ([0x7Aa9…D026](https://explorer.rayls.com/address/0x7Aa92401dF4C0f52E744bB5C9d96CaF5aB07D026), a proxy). I checked both contracts on the explorer and found:
 
 - A `setCompliance` call on the vault pointed it at this module on 20 Nov 2026, 17:53 IST. It was sent from an externally owned account ([tx, block 14,862,478](https://explorer.rayls.com/tx/0xb4c872b3129f97ca86805f513140e618ba60366bc9de877b26d8c3cda77b522e)).
 - The module's source keeps personal data off chain. A wallet maps to an opaque subject id, and the subject holds an attestation with a level, a country code and an expiry. A code comment, in Portuguese, says redemption and burn are never blocked.
@@ -138,7 +138,7 @@ An institution's own ledger is called a Rayls Sovereign ledger, and Rayls docume
 
 Two limits matter for the second control. Message encryption is optional on this route and always on for the Private Network route (same docs page). And a mirror token on the public chain sits on a public ledger, so its transfers are readable unless it is shielded. Rayls' shielded payments on the public chain exist today only as Enygma Public, a testnet pilot, which its docs say needs no Rayls Sovereign ledger and no Private Network ([Rayls docs, Enygma Public](https://docs.rayls.com/docs/enygma-public), updated 11 Nov 2026). Whether a bridged token can be shielded there is an open question below.
 
-Who runs the public side matters to a compliance team too. Rayls' docs say the Public Chain launched on 30 Apr 2026 with all validators under the control of the Rayls Foundation, and that Rayls plans to grow the permissioned validator set to about 20 across 2026 ([Rayls docs, run a validator](https://docs.rayls.com/docs/running-a-rayls-public-chain-validator), updated 22 Oct 2026). The Rayls site said on 5 Dec 2026 that the chain is secured by "currently seven active validators and growing" ([Rayls, What is Rayls](https://www.rayls.com/what-is-rayls), fetched 5 Dec 2026). I did not verify the count on chain.
+Who runs the public side matters to a compliance team too. Rayls' docs say the Public Chain launched on 30 Apr 2026 with all validators under the control of the Rayls Foundation, and that Rayls plans to grow the permissioned validator set to about 20 across 2026 ([Rayls docs, run a validator](https://docs.rayls.com/docs/running-a-rayls-public-chain-validator), updated 22 Oct 2026). The Rayls site said on 5 Dec 2026 that the chain is secured by "currently seven active validators and growing" ([Rayls, What is Rayls](https://www.rayls.com/what-is-rayls), fetched 5 Dec 2026). The first figure is a plan for the year and the second is the site's current count. I did not verify the count on chain.
 
 ## How can a ledger control who may read?
 
@@ -196,7 +196,7 @@ What I did not observe. The app's send screen says the auditor sees who paid who
 
 ## Where does Rayls fit?
 
-[Rayls](https://www.rayls.com/?utm_source=medium&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny) is one place where the two controls can be set separately: a gated vault on the public chain (TokenOne, mainnet), a shielded design with an auditor (Enygma Public, a testnet pilot) and private networks with an operator key (documented), plus a documented one-to-one bridge from a private ledger to the public chain. It is not the only route. The Ethereum products above set the first control without the second. I tested the first control on the Rayls testnet and read it on mainnet. For the second, I tested only the public side of Enygma Public, a testnet pilot. The auditor view and the Private Network operator view are documented by Rayls and not tested by me.
+[Rayls](https://www.rayls.com/?utm_source=medium&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny) is one place where the two controls can be set separately: a gated vault on the public chain (TokenOne's TKONE02, on mainnet), a shielded design with an auditor (Enygma Public, a testnet pilot) and private networks with an operator key (documented), plus a documented one-to-one bridge from a private ledger to the public chain. It is not the only route. The Ethereum products above set the first control without the second. I tested the first control on the Rayls testnet and read it on mainnet. For the second, I tested only the public side of Enygma Public, a testnet pilot. The auditor view and the Private Network operator view are documented by Rayls and not tested by me.
 
 ## Which compliance rule applies to whom?
 
@@ -234,9 +234,11 @@ No contract makes these duties go away. What a contract can do is enforce the fi
 
 ## What does this show, and what does it not show?
 
-What my test shows: on the Rayls testnet, a contract I wrote could decide who moves a token, keep exit open for someone who lost eligibility, and leave every refusal readable by anyone. The mainnet reads show a production vault using the same pattern. My Enygma Public test, one payment on a testnet pilot, showed the public seeing addresses and amounts when shielding and unshielding, but not who paid whom or how much in the shielded send. None of this shows that any setup is legally compliant, that real KYC works, or what the Enygma auditor sees. For that I rely on Rayls' docs and say so.
+Tested by me: on the Rayls testnet, a contract I wrote could decide who moves a token, keep exit open for someone who lost eligibility, and leave every refusal readable by anyone. The mainnet reads show a production vault using the same pattern. My Enygma Public test, one payment on a testnet pilot, showed the public seeing addresses and amounts when shielding and unshielding, but not who paid whom or how much in the shielded send.
 
-What I would do with it: pick each control on purpose, write down the answer to both questions for every venue, and treat a contract as the enforcement step, not the compliance decision.
+Not shown by my tests: none of this shows that any setup is legally compliant, that real KYC works, or what the Enygma auditor sees. For that I rely on Rayls' docs and say so.
+
+Pick each control on purpose and write down both answers for every venue. A contract enforces a policy. It does not make the compliance decision.
 
 ## What is still unanswered?
 
