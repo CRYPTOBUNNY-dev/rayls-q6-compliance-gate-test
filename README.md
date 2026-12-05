@@ -151,7 +151,7 @@ An institution's own ledger is called a Rayls Sovereign ledger, and Rayls docume
 
 Two points matter for the second control. Message encryption is always on for the Private Network route and optional on this route (same docs page). And a mirror token on the public chain sits on a public ledger, so its transfers are readable unless it is shielded. In the docs I read, shielded payments on the Public Chain are Enygma Public, a testnet pilot, which its docs say needs no Rayls Sovereign ledger and no Private Network ([Rayls docs, Enygma Public](https://docs.rayls.com/docs/enygma-public), updated 11 Nov 2026). Whether a bridged token can be shielded there is an open question below.
 
-Who runs the public side matters to a compliance team too. The Rayls site showed "currently seven active validators and growing" on 5 Dec 2026 ([Rayls, What is Rayls](https://www.rayls.com/what-is-rayls), fetched 5 Dec 2026). The Public Chain launched on 30 Apr 2026 with a permissioned validator set under the Rayls Foundation's control, and external partners can apply to join. Rayls' docs, updated 22 Oct 2026, also state a plan to grow the set to about 20 across 2026 ([Rayls docs, run a validator](https://docs.rayls.com/docs/running-a-rayls-public-chain-validator)). I did not verify the count on chain.
+Who runs the public side matters to a compliance team too. The Rayls site showed "currently seven active validators and growing" on 5 Dec 2026 ([Rayls, What is Rayls](https://www.rayls.com/what-is-rayls?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny), fetched 5 Dec 2026). The Public Chain launched on 30 Apr 2026 with a permissioned validator set under the Rayls Foundation's control, and external partners can apply to join. Rayls' docs, updated 22 Oct 2026, also state a plan to grow the set to about 20 across 2026 ([Rayls docs, run a validator](https://docs.rayls.com/docs/running-a-rayls-public-chain-validator)). I did not verify the count on chain.
 
 ## How can a ledger control who may read?
 
@@ -291,7 +291,7 @@ Rayls posts and pages:
 - TokenOne on Rayls, 11 Nov 2026: https://www.rayls.com/blog/tokenone-tokenised-brazilian-credit-rayls-public-chain?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny
 - First vault launch deposits, 15 Oct 2026: https://www.rayls.com/blog/first-vault-on-rayls-launch-deposits-open?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny
 - Terms for vaults on Rayls, last modified 1 Oct 2026: https://dapp.rayls.com/vaults/terms
-- What is Rayls (validator count, fetched 5 Dec 2026): https://www.rayls.com/what-is-rayls
+- What is Rayls (validator count, fetched 5 Dec 2026): https://www.rayls.com/what-is-rayls?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=cryptobunny
 
 Contracts and my tests:
 - TKONE02 vault: https://explorer.rayls.com/address/0x870c2c4cfAf895f55163385813164E5808AE7029
