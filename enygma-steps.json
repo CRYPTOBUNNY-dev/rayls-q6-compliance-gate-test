@@ -1,0 +1,456 @@
+[
+ {
+  "step": "faucet_usdr_A",
+  "hash": "0xb8d784733d5195a3c783dcb4c325883c0bb476d3347ba1aa0fb4aaf47ec47173",
+  "block": 27011888,
+  "ist": "2026-12-05 11:15:26 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0xf10a827a",
+  "to_name": null,
+  "method": "0x75107f4b",
+  "transfers": [
+   [
+    "0xf10a827a",
+    "A",
+    "USDr",
+    5.0
+   ]
+  ],
+  "logs": [
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "0xd9714516083246229764b3d74d80bf6f22dc0e252541ddf9ab28a9011711d8d9"
+  ],
+  "A_addr_anywhere": true,
+  "B_addr_anywhere": false
+ },
+ {
+  "step": "faucet_rls_A",
+  "hash": "0xaaee32d2107745d255b1bae5dd10d3cfc260e2461d74f7f92e9c660b6c1fb0c3",
+  "block": 27011888,
+  "ist": "2026-12-05 11:15:26 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0x07e17e17",
+  "to_name": "ERC1967Proxy",
+  "method": "transfer",
+  "transfers": [
+   [
+    "0xa5f0c684",
+    "A",
+    "RLS",
+    2500.0
+   ]
+  ],
+  "logs": [
+   "Transfer(address indexed from, address indexed to, uint256 value)"
+  ],
+  "A_addr_anywhere": true,
+  "B_addr_anywhere": false
+ },
+ {
+  "step": "register_A",
+  "hash": "0x88f397d4afe29b164963286603f6f323f4b1dc5049727370224024fc565d21e7",
+  "block": 27012065,
+  "ist": "2026-12-05 11:17:02 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0x57029f95",
+  "to_name": "EnygmaRelay",
+  "method": "forward",
+  "transfers": [
+   [
+    "A",
+    "0xeb3aa5e1",
+    "RLS",
+    160.08
+   ],
+   [
+    "0xeb3aa5e1",
+    "0xa5f0c684",
+    "RLS",
+    101.892048
+   ],
+   [
+    "0xeb3aa5e1",
+    "0x71af0996",
+    "RLS",
+    15.2838072
+   ],
+   [
+    "0xeb3aa5e1",
+    "A",
+    "RLS",
+    42.9041448
+   ]
+  ],
+  "logs": [
+   "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+   "Approval(address indexed owner, address indexed spender, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "UserRegistered(address indexed user, uint256 pkSpend, bytes pkView, bytes mlKemAuditCt, by",
+   "UsernameSet(address indexed user, string username)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Relayed(address indexed from, address indexed to, uint256 nonce, address indexed relayer, ",
+   "FeesPaid(address indexed from, uint256 relayerFee, uint256 treasuryFee, address token, uin"
+  ],
+  "A_addr_anywhere": true,
+  "B_addr_anywhere": false
+ },
+ {
+  "step": "shield_rls_A",
+  "hash": "0x048ccefbe865800f5943608fe1b738f9b62161fe3106e251e2dd1cfae31ac3d5",
+  "block": 27012459,
+  "ist": "2026-12-05 11:20:37 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0x57029f95",
+  "to_name": "EnygmaRelay",
+  "method": "forward",
+  "transfers": [
+   [
+    "A",
+    "0xeb3aa5e1",
+    "RLS",
+    82.8
+   ],
+   [
+    "A",
+    "0x9c5ad5e5",
+    "RLS",
+    1500.0
+   ],
+   [
+    "0xeb3aa5e1",
+    "0xa5f0c684",
+    "RLS",
+    46.639968
+   ],
+   [
+    "0xeb3aa5e1",
+    "0x71af0996",
+    "RLS",
+    6.9959952
+   ],
+   [
+    "0xeb3aa5e1",
+    "A",
+    "RLS",
+    29.1640368
+   ]
+  ],
+  "logs": [
+   "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+   "Approval(address indexed owner, address indexed spender, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Approval(address indexed owner, address indexed spender, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+   "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, byte",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Relayed(address indexed from, address indexed to, uint256 nonce, address indexed relayer, ",
+   "FeesPaid(address indexed from, uint256 relayerFee, uint256 treasuryFee, address token, uin"
+  ],
+  "A_addr_anywhere": true,
+  "B_addr_anywhere": false
+ },
+ {
+  "step": "shield_usdr_A",
+  "hash": "0x3e61f007d18ec683dea2b648da755c169d6d38f24103fb828d7e2ab57e501edc",
+  "block": 27012634,
+  "ist": "2026-12-05 11:22:13 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0x57029f95",
+  "to_name": "EnygmaRelay",
+  "method": "relay",
+  "transfers": [
+   [
+    "A",
+    "0x5fb5d733",
+    "USDr",
+    3.0
+   ],
+   [
+    "0x5fb5d733",
+    "0x9c5ad5e5",
+    "USDr",
+    3.0
+   ],
+   [
+    "A",
+    "0x71af0996",
+    "USDr",
+    0.0075
+   ],
+   [
+    "0x9c5ad5e5",
+    "0x57029f95",
+    "RLS",
+    154.56
+   ],
+   [
+    "0x57029f95",
+    "0x71af0996",
+    "RLS",
+    20.16
+   ],
+   [
+    "0x57029f95",
+    "0xa5f0c684",
+    "RLS",
+    134.4
+   ]
+  ],
+  "logs": [
+   "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "AuthorizationUsed(address indexed authorizer, bytes32 indexed nonce)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+   "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, byte",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "AuthorizationUsed(address indexed authorizer, bytes32 indexed nonce)",
+   "Relayed(address indexed from, address indexed to, uint256 nonce, address indexed relayer, ",
+   "FeesPaid(address indexed from, uint256 relayerFee, uint256 treasuryFee, address token, uin",
+   "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+   "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+   "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, byte",
+   "FeePaidOut(uint256 indexed vaultId, address indexed token, address indexed to, uint256 amo",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "FeeSettled(bytes32 indexed action, address indexed token, uint256 amount, uint256 relayerP"
+  ],
+  "A_addr_anywhere": true,
+  "B_addr_anywhere": false
+ },
+ {
+  "step": "faucet_usdr_B",
+  "hash": "0xd1abb004d34de9ca5ff5e46772cc48454c28b3e3ee8511d60cca4eb2d0c87b0e",
+  "block": 27012843,
+  "ist": "2026-12-05 11:24:07 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0xf10a827a",
+  "to_name": null,
+  "method": "0x75107f4b",
+  "transfers": [
+   [
+    "0xf10a827a",
+    "B",
+    "USDr",
+    5.0
+   ]
+  ],
+  "logs": [
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "0xd9714516083246229764b3d74d80bf6f22dc0e252541ddf9ab28a9011711d8d9"
+  ],
+  "A_addr_anywhere": false,
+  "B_addr_anywhere": true
+ },
+ {
+  "step": "faucet_rls_B",
+  "hash": "0xe432c42069d6101e63edeff410c89bcecde023820fb9078b933459ce74dd4573",
+  "block": 27012843,
+  "ist": "2026-12-05 11:24:07 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0x07e17e17",
+  "to_name": "ERC1967Proxy",
+  "method": "0xa9059cbb",
+  "transfers": [
+   [
+    "0xa5f0c684",
+    "B",
+    "RLS",
+    2500.0
+   ]
+  ],
+  "logs": [
+   "Transfer(address indexed from, address indexed to, uint256 value)"
+  ],
+  "A_addr_anywhere": false,
+  "B_addr_anywhere": true
+ },
+ {
+  "step": "register_B",
+  "hash": "0x82b579701243f0d4d0d684573d5954f744936b26315c7423f96f6f9938a69e5c",
+  "block": 27012888,
+  "ist": "2026-12-05 11:24:31 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0x57029f95",
+  "to_name": "EnygmaRelay",
+  "method": "forward",
+  "transfers": [
+   [
+    "B",
+    "0xeb3aa5e1",
+    "RLS",
+    160.08
+   ],
+   [
+    "0xeb3aa5e1",
+    "0xa5f0c684",
+    "RLS",
+    101.892048
+   ],
+   [
+    "0xeb3aa5e1",
+    "0x71af0996",
+    "RLS",
+    15.2838072
+   ],
+   [
+    "0xeb3aa5e1",
+    "B",
+    "RLS",
+    42.9041448
+   ]
+  ],
+  "logs": [
+   "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+   "Approval(address indexed owner, address indexed spender, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "UserRegistered(address indexed user, uint256 pkSpend, bytes pkView, bytes mlKemAuditCt, by",
+   "UsernameSet(address indexed user, string username)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Relayed(address indexed from, address indexed to, uint256 nonce, address indexed relayer, ",
+   "FeesPaid(address indexed from, uint256 relayerFee, uint256 treasuryFee, address token, uin"
+  ],
+  "A_addr_anywhere": false,
+  "B_addr_anywhere": true
+ },
+ {
+  "step": "shielded_send_A_to_B",
+  "hash": "0xc49dece8f81ca61402784ba0fa3b2e92e413b96f424616c2e311677329f481b8",
+  "block": 27013016,
+  "ist": "2026-12-05 11:25:41 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0x57029f95",
+  "to_name": "EnygmaRelay",
+  "method": "relay",
+  "transfers": [
+   [
+    "0x9c5ad5e5",
+    "0x57029f95",
+    "RLS",
+    154.56
+   ],
+   [
+    "0x57029f95",
+    "0x71af0996",
+    "RLS",
+    20.16
+   ],
+   [
+    "0x57029f95",
+    "0xa5f0c684",
+    "RLS",
+    134.4
+   ]
+  ],
+  "logs": [
+   "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+   "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+   "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+   "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+   "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, byte",
+   "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, byte",
+   "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+   "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+   "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, byte",
+   "FeePaidOut(uint256 indexed vaultId, address indexed token, address indexed to, uint256 amo",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "FeeSettled(bytes32 indexed action, address indexed token, uint256 amount, uint256 relayerP"
+  ],
+  "A_addr_anywhere": false,
+  "B_addr_anywhere": false
+ },
+ {
+  "step": "unshield_usdr_A",
+  "hash": "0xea27f20338d42c86408f2b07105e89f5bbec139010f07a40fb70409d1cfb0adc",
+  "block": 27013243,
+  "ist": "2026-12-05 11:27:45 IST",
+  "status": "ok",
+  "result": "success",
+  "from": "0xa5f0c684",
+  "to": "0x57029f95",
+  "to_name": "EnygmaRelay",
+  "method": "relay",
+  "transfers": [
+   [
+    "0x9c5ad5e5",
+    "A",
+    "USDr",
+    1.0
+   ],
+   [
+    "A",
+    "0x71af0996",
+    "USDr",
+    0.0025
+   ],
+   [
+    "0x9c5ad5e5",
+    "0x57029f95",
+    "RLS",
+    176.64
+   ],
+   [
+    "0x57029f95",
+    "0x71af0996",
+    "RLS",
+    23.04
+   ],
+   [
+    "0x57029f95",
+    "0xa5f0c684",
+    "RLS",
+    153.6
+   ]
+  ],
+  "logs": [
+   "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+   "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+   "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+   "PartialWithdrawal(uint256 indexed vaultId, address indexed recipient, uint256 amount, uint",
+   "PaidOut(uint256 indexed vaultId, address indexed token, address indexed recipient, uint256",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "AuthorizationUsed(address indexed authorizer, bytes32 indexed nonce)",
+   "Relayed(address indexed from, address indexed to, uint256 nonce, address indexed relayer, ",
+   "FeesPaid(address indexed from, uint256 relayerFee, uint256 treasuryFee, address token, uin",
+   "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+   "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+   "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, byte",
+   "FeePaidOut(uint256 indexed vaultId, address indexed token, address indexed to, uint256 amo",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "Transfer(address indexed from, address indexed to, uint256 value)",
+   "FeeSettled(bytes32 indexed action, address indexed token, uint256 amount, uint256 relayerP"
+  ],
+  "A_addr_anywhere": true,
+  "B_addr_anywhere": false
+ }
+]
